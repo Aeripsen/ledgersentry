@@ -1018,7 +1018,7 @@ DEPLOY.md        exact steps and captured CI output for every target
 ## Attribution
 
 - The reject-to-review knob is the same architecture as FlowSentry's two-stage reject
-  option, from my accepted SECRYPT 2026 paper on hierarchical UDP/QUIC intrusion
+  option, from my published SECRYPT 2026 paper on hierarchical UDP/QUIC intrusion
   detection, retargeted here from network flows to financial transactions.
 - Sparkov, IEEE-CIS, the Amazon `fraud-dataset-benchmark`, and the ULB credit-card set
   are public/synthetic datasets from their respective authors - see the Data table
